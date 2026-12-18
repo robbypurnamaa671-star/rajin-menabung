@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Rajin Menabung</string>
+    <string name="title_activity_main">Rajin Menabung</string>
+    <string name="package_name">id.rajinmenabung.app</string>
+    <string name="custom_url_scheme">id.rajinmenabung.app</string>
+</resources>

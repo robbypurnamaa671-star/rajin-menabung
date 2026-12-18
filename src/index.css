@@ -1,0 +1,187 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-bg: var(--c-bg);
+  --color-surface: var(--c-surface);
+  --color-surface-2: var(--c-surface-2);
+  --color-line: var(--c-line);
+  --color-ink: var(--c-ink);
+  --color-muted: var(--c-muted);
+  --color-accent: var(--c-accent);
+  --color-accent-ink: var(--c-accent-ink);
+  --color-accent-soft: var(--c-accent-soft);
+  --color-accent-strong: var(--c-accent-strong);
+  --color-mint: var(--c-mint);
+  --color-out: var(--c-out);
+  --color-gold: #f2b33d;
+  --color-danger: #ef4444;
+  --color-warn: #f59e0b;
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+:root {
+  --c-bg: #f5f8f6;
+  --c-surface: #ffffff;
+  --c-surface-2: #edf3ef;
+  --c-line: #dbe5df;
+  --c-ink: #10231a;
+  --c-muted: #5c6f64;
+  --c-accent: #16a34a;
+  --c-accent-strong: #15803d;
+  --c-accent-ink: #ffffff;
+  --c-accent-soft: #dcfce7;
+  --c-mint: #a7f3d0;
+  --c-out: #ea580c;
+  --chart-in: #059669;
+  --chart-out: #ea580c;
+  --chart-grid: #e3ebe6;
+  --sat: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --sab: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+  --sal: var(--safe-area-inset-left, env(safe-area-inset-left, 0px));
+  --sar: var(--safe-area-inset-right, env(safe-area-inset-right, 0px));
+  color-scheme: light;
+}
+
+.dark {
+  --c-bg: #0b1410;
+  --c-surface: #121f19;
+  --c-surface-2: #182a21;
+  --c-line: #22382c;
+  --c-ink: #e6efe9;
+  --c-muted: #91a79a;
+  --c-accent: #34d399;
+  --c-accent-strong: #22c55e;
+  --c-accent-ink: #052e1a;
+  --c-accent-soft: #123526;
+  --c-mint: #1f5a42;
+  --c-out: #fb923c;
+  --chart-in: #10b981;
+  --chart-out: #ea580c;
+  --chart-grid: #22382c;
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--c-bg);
+  color: var(--c-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+input,
+textarea,
+select {
+  user-select: text;
+  -webkit-user-select: text;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  cursor: pointer;
+}
+
+.pt-safe {
+  padding-top: var(--sat);
+}
+.pb-safe {
+  padding-bottom: var(--sab);
+}
+.px-safe {
+  padding-left: var(--sal);
+  padding-right: var(--sar);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+@keyframes sheet-in {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.anim-sheet {
+  animation: sheet-in 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.anim-fade {
+  animation: fade-in 0.16s ease-out;
+}
+.anim-pop {
+  animation: pop-in 0.18s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-sheet,
+  .anim-fade,
+  .anim-pop {
+    animation: none;
+  }
+}
+
+
+/* progress bars grow smoothly when savings are added */
+.bar-fill {
+  transition: width 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes bump {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+.anim-bump {
+  animation: bump 0.4s ease-out;
+}
+.hero {
+  background: linear-gradient(135deg, #15803d 0%, #16a34a 55%, #34d399 100%);
+}
+.dark .hero {
+  background: linear-gradient(135deg, #0f5132 0%, #13703f 55%, #1f9d6b 100%);
+}
+@media (prefers-reduced-motion: reduce) {
+  .bar-fill { transition: none; }
+  .anim-bump { animation: none; }
+}
+input[type='date'] {
+  min-height: 44px;
+}

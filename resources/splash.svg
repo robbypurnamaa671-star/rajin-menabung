@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2732 2732">
+  <rect width="2732" height="2732" fill="#16a34a"/>
+  <g transform="translate(1366 1250) scale(2.2) translate(-256 -256)">
+    <rect x="146" y="196" width="220" height="210" rx="56" fill="#ffffff"/>
+    <rect x="180" y="170" width="152" height="40" rx="16" fill="#dcfce7"/>
+    <rect x="216" y="188" width="80" height="12" rx="6" fill="#15803d"/>
+    <circle cx="256" cy="300" r="50" fill="#facc15"/>
+    <circle cx="256" cy="300" r="36" fill="none" stroke="#eab308" stroke-width="8"/>
+    <text x="256" y="317" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="44" fill="#a16207" text-anchor="middle">Rp</text>
+    <path d="M256 168 C256 140 256 120 256 104" stroke="#dcfce7" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M256 128 C226 126 206 108 202 82 C230 82 252 98 256 128 Z" fill="#bbf7d0"/>
+    <path d="M256 116 C282 112 300 94 304 70 C278 70 258 86 256 116 Z" fill="#dcfce7"/>
+  </g>
+  <text x="1366" y="1880" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="105" fill="#ffffff" text-anchor="middle">Rajin Menabung</text>
+</svg>
