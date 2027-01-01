@@ -94,5 +94,5 @@ Pengaturan > Data & cadangan: ekspor JSON, impor JSON (data saat ini disimpan du
 - `SCHEDULE_EXACT_ALARM` dihapus: pengingat tidak perlu tepat menit, jadi tidak memakai izin yang dibatasi Google Play.
 - `allowBackup=false` dan aturan ekstraksi data mengecualikan semuanya, agar catatan keuangan tidak ikut ke cadangan cloud Google. Konsekuensinya: data hilang jika aplikasi dihapus tanpa ekspor. Ini dijelaskan di onboarding, Pengaturan, dan halaman Tentang.
 - `windowSoftInputMode="adjustResize"` agar keyboard tidak menutupi input; input nominal juga menggulir ke tengah saat fokus.
-- Ikon adaptif, ikon notifikasi monokrom (`ic_stat_notify`), dan splash terang/gelap dibuat dari `resources/` dengan `npx @capacitor/assets generate --android`.
+- Ikon adaptif, ikon notifikasi monokrom (`ic_stat_notify`), dan splash terang/gelap dibuat dari PNG di `resources/` dengan `npx @capacitor/assets generate --android` (SVG lama disimpan di `resources/old/`). Gambar pembuka layar penuh ada di `public/splash.webp`, ditampilkan `index.html` dan ditutup oleh `src/splash.ts`.
 - APK belum dibangun di lingkungan pengembangan ini (unduhan Android SDK diblokir di sana). Proyek `android/` sudah di-sync dan siap dibuka di Android Studio.

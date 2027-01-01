@@ -20,7 +20,7 @@ export default function Onboarding() {
     <div className="pt-safe pb-safe fixed inset-0 z-[80] overflow-y-auto bg-bg" role="dialog" aria-modal="true" aria-label="Selamat datang">
       <div className="mx-auto flex min-h-full max-w-md flex-col px-6 py-8">
         <div className="flex flex-col items-center text-center">
-          <img src="./favicon.svg" alt="" className="h-20 w-20" />
+          <img src="./favicon.png" alt="" className="h-20 w-20" />
           <h1 className="mt-4 text-2xl font-extrabold tracking-tight">Rajin Menabung</h1>
           <p className="mt-1 text-muted">Teman kecil untuk kebiasaan menabung yang konsisten.</p>
         </div>

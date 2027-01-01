@@ -4,7 +4,7 @@ export default function About() {
   return (
     <Page title="Tentang Rajin Menabung" back>
       <div className="mb-6 flex flex-col items-center text-center">
-        <img src="./favicon.svg" alt="" className="h-20 w-20" />
+        <img src="./favicon.png" alt="" className="h-20 w-20" />
         <h2 className="mt-3 text-xl font-bold">Rajin Menabung</h2>
         <p className="text-sm text-muted">Versi 1.0.0</p>
         <p className="mt-2 max-w-sm text-sm">Pendamping kebiasaan menabung yang sederhana. Mulai dari Rp5.000, buat target sesuai kemampuan, dan lihat tabunganmu tumbuh.</p>
